@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+body{
+    text-align: center;
+}
+.menu{
+    background-color: dodgerblue;
+    display: inline-flex;
+}
+.menu a{
+    text-decoration: none;
+    color: navy;
+    padding: 0 10px;
+}
+.menu a:hover{
+    background-color: navy;
+    color: dodgerblue;
+}
+.menu a.active{
+    background-color: navy;
+    color: dodgerblue;
+}
+.pausa{
+    position: fixed;
+    bottom: 20px;
+    right: 10px;
+}
+#comenzar{
+   background-color: black;
+   padding: 10px 20px;
+   color: white;
+   font-size: 1.7rem;
+   border-top-right-radius: 30px;
+   border-bottom-right-radius: 30px;
+   border-left: 10px solid dodgerblue;
+   text-transform: uppercase;
+   text-decoration: none;
+   cursor: pointer;
+}
+#fondo{
+    background-color:darkslategray ; 
+    padding: 20px; 
+    border-radius: 15px; 
+    box-shadow: 0 4px 20px gray; 
+    position: relative; 
+    margin: 20px; 
+    transition: transform 0.3px;
+}
+#fondo:hover{
+    transform: translateY(-5px);
+}
